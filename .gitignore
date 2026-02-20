@@ -1,0 +1,13 @@
+# Sensitive
+*.key
+*.pem
+.ssh/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+*~
